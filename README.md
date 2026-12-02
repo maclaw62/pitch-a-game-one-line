@@ -4,8 +4,7 @@
 [![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/maclaw62/pitch-a-game-one-line/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 [![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/maclaw62/pitch-a-game-one-line/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
-A one-line game pitch: the last lighthouse keeper, and every ship
-saved rewrites the coastline. Printed by `main.py`.
+A one-sentence pitch for a city-builder set on a sleeping giant whose dreams shift with every building. Produced by `main.py`.
 
 ## Run it
 
