@@ -1,13 +1,17 @@
-"""Write the entry's one-line pitch for a game."""
+"""Write and print a one-line game pitch."""
 
 import os
 
-line = (
-    "You are the last lighthouse keeper, and every ship you save "
-    "rewrites the coastline — and your memories of it."
-)
-out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-os.makedirs(out_dir, exist_ok=True)
-with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-    f.write(line)
-print(line)
+LINE = "Grow a city on a sleeping giant's back, and every building you place changes his dreams."
+
+
+def main() -> None:
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(LINE)
+    print(LINE)
+
+
+if __name__ == "__main__":
+    main()
